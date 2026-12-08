@@ -59,3 +59,11 @@ not installed with the plugins; ask Claude for one by name to start from it.
 - Naming: the marketplace `name` may not look like an official Anthropic one
   (`claude-plugins`, `claude-plugins-common` are rejected by `claude plugin validate`).
   The repo name has no such limit, hence repo `claude-plugins`, marketplace `digitalemagine`.
+
+## Licence
+
+[MIT](LICENSE). It covers the plugins themselves. What you make with them (decks, desks,
+images, and the starter templates once copied into your own files) is yours, with no
+notice needed. The only exception is code that is copied whole into your files and
+carries its own one-line notice (`slide-edit.js` in decks, the desk page's script):
+leave that line in place.

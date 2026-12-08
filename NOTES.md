@@ -7,10 +7,11 @@ Usage is in `README.md` (overview) and each plugin's `README.md` (details, exten
 
 - Published as `digitalemagine/claude-plugins`, marketplace name `digitalemagine`.
 - Plugin author is a name only; no company email anywhere in the repo.
-- Tagged `html-slides--v0.2.0`. Installs verified from GitHub.
+- Tagged `html-slides--v0.2.0`. Installs verified from GitHub. Current 0.2.1 (licence
+  fields and notice only) is not tagged.
 - `personal-desk` 0.1.0 (page template_version 3): not yet tagged. Its SKILL.md pins the
   template URL to tag `personal-desk--v0.1.0` with a sha256, so tag exactly that commit.
-- `image-gen` 0.1.0, not yet tagged. Backends: Gemini (API, web app, hand-off) and Mistral API (experimental).
+- `image-gen` tagged `image-gen--v0.1.0`; current 0.1.1 (licence fields only) is not tagged. Backends: Gemini (API, web app, hand-off) and Mistral API (experimental).
   Gemini API path tested against a mock only (no key yet).
 - At least one private organisation marketplace re-lists `html-slides` (`git-subdir`
   source pinned to a release tag) next to its theme pack, so its users add one
@@ -39,6 +40,12 @@ via `${CLAUDE_SKILL_DIR}` with "use when" lines and defaults). `html-slide-edit`
 such skills and invokes them before choosing a theme. Rejected: forks (drift); a
 `userConfig` themes folder (needs per-machine setup). Keep the latter as fallback if
 discovery by description proves unreliable.
+
+**MIT licence.** The plugins are meant to be extended by organisations, so a permissive
+licence that legal teams pre-approve. MIT rather than Apache-2.0 because some code is
+copied whole into users' files (`slide-edit.js` into decks, the desk page script): MIT
+needs only the one-line notice those files carry, Apache would need the licence text
+alongside. Output and copied starter templates belong to the user (README).
 
 **One repo per audience.** Generic plugins here; each organisation's add-ons in its own
 private repo. Plugin count is not a reason to split further; independent versions come
@@ -210,5 +217,3 @@ How to re-run: `tests/README.md` (test deck builder + manual checklist, engine/t
    backends would cover those.
 11. image-gen: Mistral: Le Chat web app path (supports edits and uploads) not built.
 12. image-gen: Presets from PicoPersona (JS-rendered site, not read yet).
-13. Repo has no LICENSE (plugin directory submission would require one; also affects
-   html-slides).

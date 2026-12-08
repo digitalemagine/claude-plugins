@@ -11,7 +11,7 @@ tasks, ideas and priorities. Claude reads and writes it with the `ArtifactData` 
 change data; republish only to create, rename or update a desk.
 
 Template: `desk-template.html`, template_version 3,
-sha256 `b7a84989101cb6ccf3992db68e3d5ccfee6a6d14fbf148388ece6b0aff689a32`.
+sha256 `97a709c57cad02f02b58f93fff531adbde227d5b48271a2291becded693c8689`.
 
 Capabilities, on every publish of a desk (creating or updating; a publish that names
 capabilities replaces them all): `{"db": {"rules": [{"path": "", "read": "owner",

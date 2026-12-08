@@ -1,4 +1,5 @@
 /* slide-edit v1 — in-browser text editing for self-contained HTML decks and pages.
+ * (c) Stefano Crosta, MIT License: https://github.com/digitalemagine/claude-plugins
  *
  * Off unless the URL carries ?edit (e.g. deck.html?edit or deck.html?edit=1#4).
  * Without it this script returns immediately and changes nothing.
